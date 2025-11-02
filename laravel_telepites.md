@@ -207,6 +207,3 @@ http://localhost:8000
 | Laravel Installerrel | `laravel new project-nev` | Gyors új projektekhez, globális telepítés után |
 
 ---
-
-Készítette: Laravel Pro  
-Ajánlott környezet: PHP 8.2+, Composer, Laragon
